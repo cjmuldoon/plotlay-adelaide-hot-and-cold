@@ -1,0 +1,691 @@
+place,year,hottest_day,coldest_night
+Gawler,1996,45.1,0.9
+Gawler,1997,43.2,-1.0
+Gawler,1998,42.4,0.4
+Gawler,1999,44.2,-1.5
+Gawler,2000,43.1,0.5
+Gawler,2001,45.3,1.0
+Gawler,2002,42.7,-1.4
+Gawler,2003,45.5,0.1
+Gawler,2004,45.6,0.1
+Gawler,2005,43.8,1.1
+Gawler,2006,44.6,-2.4
+Gawler,2007,43.3,-2.0
+Gawler,2008,43.3,-1.8
+Gawler,2009,46.4,-0.5
+Gawler,2010,44.5,0.3
+Gawler,2011,43.5,-0.5
+Gawler,2012,43.2,-0.4
+Gawler,2013,45.5,1.0
+Gawler,2014,45.2,-0.5
+Gawler,2015,44.0,-1.0
+Gawler,2016,41.5,0.5
+Gawler,2017,42.0,-0.5
+Gawler,2018,45.0,-0.4
+Gawler,2019,47.6,-0.9
+Gawler,2020,44.5,-2.4
+Gawler,2021,44.3,0.7
+Gawler,2022,41.3,0.3
+Gawler,2023,42.2,0.3
+Gawler,2024,42.7,-0.6
+Gawler,2025,43.9,-0.6
+Roseworthy,1996,44.8,1.2
+Roseworthy,1997,43.6,-1.0
+Roseworthy,1998,42.7,0.5
+Roseworthy,1999,44.0,-1.2
+Roseworthy,2000,43.0,0.2
+Roseworthy,2001,45.6,1.3
+Roseworthy,2002,42.8,-2.4
+Roseworthy,2003,45.5,0.2
+Roseworthy,2004,45.8,0.0
+Roseworthy,2005,44.3,0.6
+Roseworthy,2006,45.0,-2.4
+Roseworthy,2007,43.5,-2.3
+Roseworthy,2008,43.8,-1.7
+Roseworthy,2009,46.5,-0.6
+Roseworthy,2010,44.6,0.1
+Roseworthy,2011,43.7,-0.6
+Roseworthy,2012,43.7,-0.6
+Roseworthy,2013,45.7,1.2
+Roseworthy,2014,45.5,-0.6
+Roseworthy,2015,44.2,-0.5
+Roseworthy,2016,41.6,0.4
+Roseworthy,2017,42.3,-0.8
+Roseworthy,2018,45.4,-0.7
+Roseworthy,2019,47.9,-1.4
+Roseworthy,2020,44.8,-2.6
+Roseworthy,2021,44.6,0.4
+Roseworthy,2022,41.3,0.3
+Roseworthy,2023,42.6,0.3
+Roseworthy,2024,43.0,-0.8
+Roseworthy,2025,44.1,-1.1
+Elizabeth,1996,43.8,1.3
+Elizabeth,1997,42.7,-0.1
+Elizabeth,1998,42.1,0.7
+Elizabeth,1999,43.6,-1.0
+Elizabeth,2000,43.2,0.8
+Elizabeth,2001,44.9,1.1
+Elizabeth,2002,42.6,-0.8
+Elizabeth,2003,45.2,0.8
+Elizabeth,2004,44.8,0.8
+Elizabeth,2005,43.1,1.3
+Elizabeth,2006,44.1,-1.7
+Elizabeth,2007,42.7,-0.8
+Elizabeth,2008,42.2,-1.2
+Elizabeth,2009,45.8,0.1
+Elizabeth,2010,43.9,1.0
+Elizabeth,2011,42.9,-0.2
+Elizabeth,2012,42.5,0.1
+Elizabeth,2013,45.0,1.4
+Elizabeth,2014,44.8,-0.5
+Elizabeth,2015,43.6,-0.5
+Elizabeth,2016,41.1,1.2
+Elizabeth,2017,41.7,0.5
+Elizabeth,2018,44.0,0.2
+Elizabeth,2019,47.4,-0.7
+Elizabeth,2020,43.7,-1.6
+Elizabeth,2021,44.1,0.7
+Elizabeth,2022,41.5,0.3
+Elizabeth,2023,41.5,1.2
+Elizabeth,2024,42.0,-0.7
+Elizabeth,2025,43.9,0.3
+Salisbury,1996,43.6,1.4
+Salisbury,1997,42.8,-0.3
+Salisbury,1998,42.1,0.7
+Salisbury,1999,43.9,-0.9
+Salisbury,2000,43.4,0.4
+Salisbury,2001,45.2,0.9
+Salisbury,2002,43.1,-0.6
+Salisbury,2003,45.4,1.0
+Salisbury,2004,44.7,1.0
+Salisbury,2005,43.0,1.1
+Salisbury,2006,43.9,-1.5
+Salisbury,2007,42.6,-0.6
+Salisbury,2008,41.9,-1.3
+Salisbury,2009,45.7,0.3
+Salisbury,2010,43.8,1.0
+Salisbury,2011,42.9,-0.1
+Salisbury,2012,42.4,0.1
+Salisbury,2013,45.0,1.3
+Salisbury,2014,44.8,-0.6
+Salisbury,2015,43.7,-0.3
+Salisbury,2016,41.2,1.1
+Salisbury,2017,41.9,0.6
+Salisbury,2018,43.7,0.2
+Salisbury,2019,47.5,-0.9
+Salisbury,2020,43.7,-1.4
+Salisbury,2021,44.0,0.6
+Salisbury,2022,41.8,0.4
+Salisbury,2023,41.4,1.4
+Salisbury,2024,41.9,-0.7
+Salisbury,2025,44.0,0.5
+Two Wells,1996,44.1,2.2
+Two Wells,1997,43.3,-0.3
+Two Wells,1998,42.6,0.9
+Two Wells,1999,43.5,-0.6
+Two Wells,2000,43.5,1.6
+Two Wells,2001,45.2,1.1
+Two Wells,2002,42.5,-0.5
+Two Wells,2003,44.8,1.2
+Two Wells,2004,45.3,1.0
+Two Wells,2005,43.6,1.6
+Two Wells,2006,44.9,-1.6
+Two Wells,2007,42.9,-0.8
+Two Wells,2008,42.3,-1.2
+Two Wells,2009,45.8,-0.1
+Two Wells,2010,43.8,1.5
+Two Wells,2011,43.2,-0.0
+Two Wells,2012,43.4,-0.1
+Two Wells,2013,45.5,1.6
+Two Wells,2014,45.0,-0.2
+Two Wells,2015,43.9,0.2
+Two Wells,2016,41.3,1.6
+Two Wells,2017,42.1,0.3
+Two Wells,2018,44.5,0.5
+Two Wells,2019,47.7,-0.5
+Two Wells,2020,44.1,-1.2
+Two Wells,2021,44.4,1.2
+Two Wells,2022,41.8,0.8
+Two Wells,2023,42.1,1.2
+Two Wells,2024,42.3,-0.3
+Two Wells,2025,44.0,0.4
+Port Adelaide,1996,43.1,2.7
+Port Adelaide,1997,41.8,0.5
+Port Adelaide,1998,41.0,1.6
+Port Adelaide,1999,42.7,0.4
+Port Adelaide,2000,41.7,1.9
+Port Adelaide,2001,44.2,2.5
+Port Adelaide,2002,41.0,1.3
+Port Adelaide,2003,43.3,2.2
+Port Adelaide,2004,44.0,2.2
+Port Adelaide,2005,42.5,1.6
+Port Adelaide,2006,43.6,-0.3
+Port Adelaide,2007,41.5,0.5
+Port Adelaide,2008,41.1,-0.6
+Port Adelaide,2009,44.6,1.3
+Port Adelaide,2010,41.9,1.9
+Port Adelaide,2011,42.4,0.6
+Port Adelaide,2012,42.2,1.0
+Port Adelaide,2013,44.7,2.2
+Port Adelaide,2014,44.1,0.3
+Port Adelaide,2015,43.2,1.1
+Port Adelaide,2016,40.3,1.8
+Port Adelaide,2017,42.0,1.6
+Port Adelaide,2018,42.4,1.7
+Port Adelaide,2019,46.9,0.1
+Port Adelaide,2020,43.0,-0.5
+Port Adelaide,2021,42.9,1.5
+Port Adelaide,2022,41.2,1.4
+Port Adelaide,2023,40.9,2.2
+Port Adelaide,2024,41.1,0.3
+Port Adelaide,2025,43.0,2.1
+Semaphore,1996,43.1,2.7
+Semaphore,1997,41.9,0.4
+Semaphore,1998,41.1,1.6
+Semaphore,1999,42.7,0.3
+Semaphore,2000,41.7,1.9
+Semaphore,2001,44.3,2.5
+Semaphore,2002,41.0,1.2
+Semaphore,2003,43.3,2.1
+Semaphore,2004,44.1,2.1
+Semaphore,2005,42.5,1.6
+Semaphore,2006,43.7,-0.4
+Semaphore,2007,41.5,0.4
+Semaphore,2008,41.1,-0.7
+Semaphore,2009,44.7,1.2
+Semaphore,2010,41.9,1.9
+Semaphore,2011,42.4,0.6
+Semaphore,2012,42.2,0.9
+Semaphore,2013,44.7,2.1
+Semaphore,2014,44.1,0.3
+Semaphore,2015,43.2,1.0
+Semaphore,2016,40.4,1.8
+Semaphore,2017,42.0,1.5
+Semaphore,2018,42.5,1.6
+Semaphore,2019,46.9,0.0
+Semaphore,2020,43.0,-0.5
+Semaphore,2021,43.0,1.5
+Semaphore,2022,41.2,1.4
+Semaphore,2023,40.9,2.2
+Semaphore,2024,41.2,0.2
+Semaphore,2025,43.1,2.1
+West Lakes,1996,43.1,2.7
+West Lakes,1997,41.6,0.5
+West Lakes,1998,40.8,1.6
+West Lakes,1999,42.4,0.6
+West Lakes,2000,41.4,1.9
+West Lakes,2001,44.1,2.6
+West Lakes,2002,40.7,1.4
+West Lakes,2003,42.8,2.2
+West Lakes,2004,43.9,2.3
+West Lakes,2005,42.5,1.6
+West Lakes,2006,43.5,-0.2
+West Lakes,2007,41.2,0.5
+West Lakes,2008,41.1,-0.5
+West Lakes,2009,44.5,1.5
+West Lakes,2010,41.6,1.9
+West Lakes,2011,42.3,0.6
+West Lakes,2012,42.1,1.2
+West Lakes,2013,44.6,2.3
+West Lakes,2014,44.0,0.4
+West Lakes,2015,43.1,1.3
+West Lakes,2016,40.1,1.9
+West Lakes,2017,42.0,1.7
+West Lakes,2018,42.2,1.9
+West Lakes,2019,46.8,0.2
+West Lakes,2020,42.9,-0.4
+West Lakes,2021,42.7,1.6
+West Lakes,2022,41.0,1.5
+West Lakes,2023,40.8,2.2
+West Lakes,2024,41.0,0.4
+West Lakes,2025,42.8,2.4
+Adelaide CBD,1996,42.6,2.7
+Adelaide CBD,1997,41.6,2.0
+Adelaide CBD,1998,40.3,2.2
+Adelaide CBD,1999,41.9,1.2
+Adelaide CBD,2000,40.9,2.6
+Adelaide CBD,2001,43.6,2.8
+Adelaide CBD,2002,40.9,2.0
+Adelaide CBD,2003,43.5,2.5
+Adelaide CBD,2004,43.9,2.6
+Adelaide CBD,2005,42.4,2.0
+Adelaide CBD,2006,43.0,0.1
+Adelaide CBD,2007,41.6,0.7
+Adelaide CBD,2008,41.6,0.4
+Adelaide CBD,2009,45.2,2.4
+Adelaide CBD,2010,41.9,2.0
+Adelaide CBD,2011,42.5,0.6
+Adelaide CBD,2012,41.8,1.6
+Adelaide CBD,2013,44.5,3.4
+Adelaide CBD,2014,44.4,0.6
+Adelaide CBD,2015,43.4,1.4
+Adelaide CBD,2016,40.5,1.8
+Adelaide CBD,2017,42.0,2.1
+Adelaide CBD,2018,42.7,2.3
+Adelaide CBD,2019,46.9,1.3
+Adelaide CBD,2020,43.3,-0.0
+Adelaide CBD,2021,42.7,1.6
+Adelaide CBD,2022,40.8,1.7
+Adelaide CBD,2023,40.5,2.4
+Adelaide CBD,2024,40.9,0.3
+Adelaide CBD,2025,42.9,2.6
+Glenelg,1996,42.8,2.8
+Glenelg,1997,40.7,0.9
+Glenelg,1998,40.1,1.7
+Glenelg,1999,41.7,1.3
+Glenelg,2000,40.7,2.2
+Glenelg,2001,43.6,3.1
+Glenelg,2002,40.0,2.3
+Glenelg,2003,41.9,2.4
+Glenelg,2004,43.3,3.1
+Glenelg,2005,42.2,2.3
+Glenelg,2006,43.1,0.7
+Glenelg,2007,40.7,0.4
+Glenelg,2008,41.0,0.5
+Glenelg,2009,44.2,2.4
+Glenelg,2010,41.0,2.3
+Glenelg,2011,42.0,0.9
+Glenelg,2012,41.7,2.0
+Glenelg,2013,44.3,3.3
+Glenelg,2014,43.6,1.1
+Glenelg,2015,42.8,1.8
+Glenelg,2016,39.4,2.2
+Glenelg,2017,42.0,2.5
+Glenelg,2018,41.6,2.7
+Glenelg,2019,46.3,0.7
+Glenelg,2020,42.7,0.3
+Glenelg,2021,42.2,2.2
+Glenelg,2022,40.6,2.2
+Glenelg,2023,40.6,2.6
+Glenelg,2024,40.5,0.8
+Glenelg,2025,42.3,2.9
+Brighton,1996,42.5,2.7
+Brighton,1997,40.3,1.3
+Brighton,1998,39.9,1.8
+Brighton,1999,41.3,1.6
+Brighton,2000,40.4,2.6
+Brighton,2001,43.3,3.2
+Brighton,2002,39.7,2.8
+Brighton,2003,41.9,2.6
+Brighton,2004,42.9,3.2
+Brighton,2005,41.9,3.0
+Brighton,2006,42.8,1.3
+Brighton,2007,40.6,0.7
+Brighton,2008,40.9,1.0
+Brighton,2009,44.3,2.9
+Brighton,2010,40.8,2.5
+Brighton,2011,41.7,1.0
+Brighton,2012,41.4,2.3
+Brighton,2013,43.9,3.9
+Brighton,2014,43.4,1.5
+Brighton,2015,42.6,1.9
+Brighton,2016,39.2,2.3
+Brighton,2017,41.7,2.9
+Brighton,2018,41.4,3.0
+Brighton,2019,46.2,1.1
+Brighton,2020,42.5,0.7
+Brighton,2021,42.2,2.3
+Brighton,2022,40.4,2.3
+Brighton,2023,40.3,2.8
+Brighton,2024,40.2,1.1
+Brighton,2025,42.1,3.2
+Modbury,1996,42.9,1.5
+Modbury,1997,41.8,0.5
+Modbury,1998,40.7,1.1
+Modbury,1999,42.4,-0.0
+Modbury,2000,41.6,1.8
+Modbury,2001,44.1,1.8
+Modbury,2002,42.4,0.5
+Modbury,2003,44.5,1.6
+Modbury,2004,43.9,1.5
+Modbury,2005,42.4,1.7
+Modbury,2006,42.9,-0.7
+Modbury,2007,42.0,0.2
+Modbury,2008,41.6,-0.6
+Modbury,2009,45.5,1.3
+Modbury,2010,42.9,1.4
+Modbury,2011,42.3,0.1
+Modbury,2012,41.8,0.9
+Modbury,2013,44.4,2.3
+Modbury,2014,44.3,-0.1
+Modbury,2015,43.1,0.1
+Modbury,2016,40.7,1.2
+Modbury,2017,41.4,1.2
+Modbury,2018,43.2,0.7
+Modbury,2019,46.8,-0.1
+Modbury,2020,43.2,-0.9
+Modbury,2021,43.0,1.0
+Modbury,2022,40.7,0.8
+Modbury,2023,40.6,1.7
+Modbury,2024,41.0,-0.3
+Modbury,2025,43.1,1.0
+Noarlunga,1996,42.6,3.0
+Noarlunga,1997,39.2,1.6
+Noarlunga,1998,40.0,1.8
+Noarlunga,1999,41.1,1.9
+Noarlunga,2000,40.4,2.9
+Noarlunga,2001,42.9,3.3
+Noarlunga,2002,39.8,3.4
+Noarlunga,2003,41.7,2.9
+Noarlunga,2004,42.2,3.8
+Noarlunga,2005,41.5,4.2
+Noarlunga,2006,42.5,2.7
+Noarlunga,2007,40.5,1.0
+Noarlunga,2008,41.0,2.2
+Noarlunga,2009,44.5,4.0
+Noarlunga,2010,40.4,3.3
+Noarlunga,2011,41.2,1.6
+Noarlunga,2012,41.0,3.2
+Noarlunga,2013,43.5,4.6
+Noarlunga,2014,43.3,2.6
+Noarlunga,2015,42.4,2.5
+Noarlunga,2016,38.6,2.6
+Noarlunga,2017,41.7,3.7
+Noarlunga,2018,41.3,3.3
+Noarlunga,2019,46.2,1.7
+Noarlunga,2020,42.3,1.5
+Noarlunga,2021,42.8,3.1
+Noarlunga,2022,40.6,3.1
+Noarlunga,2023,40.4,3.4
+Noarlunga,2024,39.8,1.9
+Noarlunga,2025,41.8,3.8
+McLaren Vale,1996,42.4,2.7
+McLaren Vale,1997,39.4,1.7
+McLaren Vale,1998,40.0,1.6
+McLaren Vale,1999,41.0,2.0
+McLaren Vale,2000,40.4,2.9
+McLaren Vale,2001,42.5,3.0
+McLaren Vale,2002,38.7,3.3
+McLaren Vale,2003,41.5,2.8
+McLaren Vale,2004,42.3,4.0
+McLaren Vale,2005,40.7,4.0
+McLaren Vale,2006,42.2,2.8
+McLaren Vale,2007,40.6,1.1
+McLaren Vale,2008,40.9,2.1
+McLaren Vale,2009,44.6,3.9
+McLaren Vale,2010,40.4,3.0
+McLaren Vale,2011,40.9,1.7
+McLaren Vale,2012,40.7,3.2
+McLaren Vale,2013,43.2,4.4
+McLaren Vale,2014,43.2,2.7
+McLaren Vale,2015,42.3,2.1
+McLaren Vale,2016,37.4,2.7
+McLaren Vale,2017,41.4,3.5
+McLaren Vale,2018,41.2,2.9
+McLaren Vale,2019,46.0,1.8
+McLaren Vale,2020,42.1,1.5
+McLaren Vale,2021,42.6,3.1
+McLaren Vale,2022,40.4,3.0
+McLaren Vale,2023,40.2,3.1
+McLaren Vale,2024,39.5,1.7
+McLaren Vale,2025,41.6,3.9
+Aldinga,1996,42.6,3.4
+Aldinga,1997,39.3,1.9
+Aldinga,1998,40.3,1.6
+Aldinga,1999,41.0,2.3
+Aldinga,2000,40.5,3.2
+Aldinga,2001,41.9,3.3
+Aldinga,2002,38.4,3.5
+Aldinga,2003,40.5,3.1
+Aldinga,2004,42.5,4.3
+Aldinga,2005,40.1,4.4
+Aldinga,2006,42.6,2.9
+Aldinga,2007,40.9,1.4
+Aldinga,2008,40.7,2.1
+Aldinga,2009,44.6,3.7
+Aldinga,2010,40.4,2.9
+Aldinga,2011,41.0,1.9
+Aldinga,2012,41.2,3.3
+Aldinga,2013,43.4,4.5
+Aldinga,2014,43.4,2.6
+Aldinga,2015,42.3,2.2
+Aldinga,2016,36.8,2.9
+Aldinga,2017,41.7,3.1
+Aldinga,2018,41.4,3.2
+Aldinga,2019,46.1,1.6
+Aldinga,2020,42.0,1.8
+Aldinga,2021,42.6,3.2
+Aldinga,2022,40.6,3.0
+Aldinga,2023,40.4,3.1
+Aldinga,2024,39.8,2.2
+Aldinga,2025,41.3,3.9
+Stirling,1996,38.6,-0.4
+Stirling,1997,38.2,0.8
+Stirling,1998,37.8,0.1
+Stirling,1999,37.7,1.6
+Stirling,2000,38.0,1.4
+Stirling,2001,39.5,2.6
+Stirling,2002,38.8,1.0
+Stirling,2003,40.1,1.1
+Stirling,2004,39.5,1.9
+Stirling,2005,37.9,2.5
+Stirling,2006,39.7,1.0
+Stirling,2007,37.9,1.2
+Stirling,2008,37.2,0.7
+Stirling,2009,42.9,1.8
+Stirling,2010,38.8,1.6
+Stirling,2011,39.0,0.4
+Stirling,2012,38.9,1.6
+Stirling,2013,40.9,2.0
+Stirling,2014,41.1,1.2
+Stirling,2015,39.9,0.6
+Stirling,2016,37.2,1.9
+Stirling,2017,38.3,2.0
+Stirling,2018,40.0,0.3
+Stirling,2019,43.4,1.0
+Stirling,2020,39.6,0.2
+Stirling,2021,39.4,1.5
+Stirling,2022,37.0,1.4
+Stirling,2023,37.1,2.1
+Stirling,2024,37.1,0.7
+Stirling,2025,40.1,1.9
+Mount Lofty,1996,38.7,-0.3
+Mount Lofty,1997,38.1,0.7
+Mount Lofty,1998,37.9,0.2
+Mount Lofty,1999,37.7,1.7
+Mount Lofty,2000,38.0,1.5
+Mount Lofty,2001,39.6,2.7
+Mount Lofty,2002,39.0,1.1
+Mount Lofty,2003,40.1,1.2
+Mount Lofty,2004,39.6,1.9
+Mount Lofty,2005,38.0,2.6
+Mount Lofty,2006,39.8,1.1
+Mount Lofty,2007,37.9,1.2
+Mount Lofty,2008,37.3,0.7
+Mount Lofty,2009,43.0,1.8
+Mount Lofty,2010,38.9,1.7
+Mount Lofty,2011,39.1,0.3
+Mount Lofty,2012,39.0,1.6
+Mount Lofty,2013,41.0,2.1
+Mount Lofty,2014,41.2,1.3
+Mount Lofty,2015,39.9,0.7
+Mount Lofty,2016,37.4,2.0
+Mount Lofty,2017,38.3,1.9
+Mount Lofty,2018,40.0,0.4
+Mount Lofty,2019,43.4,1.1
+Mount Lofty,2020,39.7,0.2
+Mount Lofty,2021,39.5,1.5
+Mount Lofty,2022,37.1,1.5
+Mount Lofty,2023,37.2,2.2
+Mount Lofty,2024,37.2,0.7
+Mount Lofty,2025,40.1,1.9
+Lobethal,1996,40.0,-0.8
+Lobethal,1997,38.6,-0.3
+Lobethal,1998,38.1,-0.1
+Lobethal,1999,38.5,0.7
+Lobethal,2000,38.7,1.4
+Lobethal,2001,40.8,1.6
+Lobethal,2002,39.9,0.2
+Lobethal,2003,41.3,0.5
+Lobethal,2004,40.5,1.3
+Lobethal,2005,39.0,2.0
+Lobethal,2006,40.4,0.3
+Lobethal,2007,39.6,0.4
+Lobethal,2008,38.7,0.1
+Lobethal,2009,43.8,1.1
+Lobethal,2010,40.4,1.2
+Lobethal,2011,39.6,-0.2
+Lobethal,2012,39.8,1.2
+Lobethal,2013,41.9,2.2
+Lobethal,2014,42.0,-0.1
+Lobethal,2015,40.5,-0.2
+Lobethal,2016,38.1,1.2
+Lobethal,2017,38.6,1.6
+Lobethal,2018,41.0,-0.1
+Lobethal,2019,44.0,0.3
+Lobethal,2020,40.8,-0.4
+Lobethal,2021,40.3,1.1
+Lobethal,2022,37.7,0.9
+Lobethal,2023,37.8,1.8
+Lobethal,2024,38.1,0.5
+Lobethal,2025,40.2,1.2
+Mount Barker,1996,40.8,-0.6
+Mount Barker,1997,39.7,-0.7
+Mount Barker,1998,38.2,-0.9
+Mount Barker,1999,39.0,-0.4
+Mount Barker,2000,39.4,1.3
+Mount Barker,2001,41.4,1.0
+Mount Barker,2002,39.7,-1.4
+Mount Barker,2003,42.1,-0.3
+Mount Barker,2004,41.2,1.0
+Mount Barker,2005,39.3,0.3
+Mount Barker,2006,40.6,-0.6
+Mount Barker,2007,40.6,-0.6
+Mount Barker,2008,39.4,-1.0
+Mount Barker,2009,44.3,0.4
+Mount Barker,2010,40.6,-0.1
+Mount Barker,2011,39.8,0.1
+Mount Barker,2012,40.0,0.0
+Mount Barker,2013,42.2,1.7
+Mount Barker,2014,42.6,-0.1
+Mount Barker,2015,41.0,-1.1
+Mount Barker,2016,38.2,0.8
+Mount Barker,2017,39.4,1.5
+Mount Barker,2018,41.5,-0.6
+Mount Barker,2019,44.3,-0.8
+Mount Barker,2020,40.9,-0.6
+Mount Barker,2021,40.8,1.0
+Mount Barker,2022,37.9,0.4
+Mount Barker,2023,37.9,0.8
+Mount Barker,2024,38.4,-0.1
+Mount Barker,2025,40.7,0.4
+Strathalbyn,1996,43.1,-0.3
+Strathalbyn,1997,41.3,-0.1
+Strathalbyn,1998,41.3,-0.3
+Strathalbyn,1999,41.9,0.0
+Strathalbyn,2000,41.7,0.9
+Strathalbyn,2001,43.3,1.4
+Strathalbyn,2002,39.5,-0.2
+Strathalbyn,2003,43.1,0.7
+Strathalbyn,2004,43.9,2.0
+Strathalbyn,2005,41.7,1.9
+Strathalbyn,2006,43.0,-0.8
+Strathalbyn,2007,42.9,-0.1
+Strathalbyn,2008,41.6,0.2
+Strathalbyn,2009,46.0,1.7
+Strathalbyn,2010,42.5,1.1
+Strathalbyn,2011,42.0,0.4
+Strathalbyn,2012,40.9,0.5
+Strathalbyn,2013,43.6,2.7
+Strathalbyn,2014,44.1,1.5
+Strathalbyn,2015,43.3,-1.3
+Strathalbyn,2016,38.6,0.9
+Strathalbyn,2017,41.0,0.5
+Strathalbyn,2018,42.7,0.1
+Strathalbyn,2019,46.4,-0.3
+Strathalbyn,2020,43.0,-0.1
+Strathalbyn,2021,43.5,0.9
+Strathalbyn,2022,40.7,1.4
+Strathalbyn,2023,40.2,1.2
+Strathalbyn,2024,40.4,-0.0
+Strathalbyn,2025,42.5,0.9
+Murray Bridge,1996,44.5,-0.9
+Murray Bridge,1997,43.5,-3.1
+Murray Bridge,1998,43.0,-2.7
+Murray Bridge,1999,43.2,-1.4
+Murray Bridge,2000,42.9,0.1
+Murray Bridge,2001,43.4,0.0
+Murray Bridge,2002,41.6,-2.0
+Murray Bridge,2003,44.6,-1.0
+Murray Bridge,2004,46.2,-1.1
+Murray Bridge,2005,43.3,-1.9
+Murray Bridge,2006,44.3,-2.6
+Murray Bridge,2007,44.5,-2.7
+Murray Bridge,2008,43.9,-2.2
+Murray Bridge,2009,46.9,-1.1
+Murray Bridge,2010,45.1,-1.6
+Murray Bridge,2011,44.7,-1.1
+Murray Bridge,2012,43.3,-2.1
+Murray Bridge,2013,45.5,0.4
+Murray Bridge,2014,45.7,-1.0
+Murray Bridge,2015,44.4,-3.1
+Murray Bridge,2016,42.4,-0.6
+Murray Bridge,2017,42.9,-0.9
+Murray Bridge,2018,45.4,-1.5
+Murray Bridge,2019,47.5,-2.3
+Murray Bridge,2020,45.1,-2.7
+Murray Bridge,2021,44.4,-0.9
+Murray Bridge,2022,42.0,-1.5
+Murray Bridge,2023,42.4,-0.4
+Murray Bridge,2024,43.1,-0.6
+Murray Bridge,2025,43.0,-0.6
+Victor Harbor,1996,42.6,2.6
+Victor Harbor,1997,40.8,1.7
+Victor Harbor,1998,40.7,0.4
+Victor Harbor,1999,41.5,2.0
+Victor Harbor,2000,41.1,3.1
+Victor Harbor,2001,40.3,2.8
+Victor Harbor,2002,39.0,-0.6
+Victor Harbor,2003,40.0,1.6
+Victor Harbor,2004,43.3,1.1
+Victor Harbor,2005,40.9,1.6
+Victor Harbor,2006,42.7,0.8
+Victor Harbor,2007,41.5,0.7
+Victor Harbor,2008,40.9,0.4
+Victor Harbor,2009,45.3,2.3
+Victor Harbor,2010,41.2,1.3
+Victor Harbor,2011,41.6,0.3
+Victor Harbor,2012,40.9,2.0
+Victor Harbor,2013,43.2,2.2
+Victor Harbor,2014,44.0,1.5
+Victor Harbor,2015,42.9,1.0
+Victor Harbor,2016,37.0,1.4
+Victor Harbor,2017,41.5,0.1
+Victor Harbor,2018,41.8,1.5
+Victor Harbor,2019,45.9,1.2
+Victor Harbor,2020,41.9,1.0
+Victor Harbor,2021,42.6,2.5
+Victor Harbor,2022,40.6,2.2
+Victor Harbor,2023,40.2,1.8
+Victor Harbor,2024,39.8,1.1
+Victor Harbor,2025,40.4,2.2
+Goolwa,1996,43.0,2.5
+Goolwa,1997,40.6,1.4
+Goolwa,1998,41.2,0.5
+Goolwa,1999,41.8,2.0
+Goolwa,2000,41.3,3.1
+Goolwa,2001,41.1,3.0
+Goolwa,2002,39.3,2.0
+Goolwa,2003,41.2,2.6
+Goolwa,2004,43.5,2.6
+Goolwa,2005,41.7,3.0
+Goolwa,2006,43.1,1.3
+Goolwa,2007,42.4,0.5
+Goolwa,2008,41.6,0.1
+Goolwa,2009,45.2,2.9
+Goolwa,2010,41.0,1.7
+Goolwa,2011,41.4,1.7
+Goolwa,2012,40.6,2.4
+Goolwa,2013,43.6,3.2
+Goolwa,2014,44.5,2.0
+Goolwa,2015,43.6,1.1
+Goolwa,2016,36.9,1.8
+Goolwa,2017,41.9,1.7
+Goolwa,2018,42.4,0.9
+Goolwa,2019,46.6,1.3
+Goolwa,2020,42.4,1.8
+Goolwa,2021,43.2,1.8
+Goolwa,2022,41.6,2.8
+Goolwa,2023,40.8,1.8
+Goolwa,2024,40.3,1.6
+Goolwa,2025,42.1,3.2

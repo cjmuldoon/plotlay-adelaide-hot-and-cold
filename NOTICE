@@ -1,0 +1,33 @@
+Adelaide's hot days and cold nights: the hottest days and coldest nights of 665 suburbs and localities of Adelaide and
+its regions, 1996 to 2025.
+Copyright 2026 Craig Muldoon. Made with Plotlay (https://www.getplotlay.com).
+
+CODE
+  The notebook and the scripts in python/ are licensed under the MIT licence (LICENSE).
+
+DATA (data/)
+  The tables, outlines and grids in data/ are licensed under Creative Commons Attribution 4.0 International
+  (LICENSE-DATA). Please credit: "Adelaide's hot days and cold nights: Plotlay (getplotlay.com), from SILO
+  (Queensland Government) and the Australian Bureau of Statistics".
+
+VISUALS (visuals/)
+  The maps and charts are licensed under Creative Commons Attribution 4.0 International. Keep this credit with them:
+  "Plotlay (getplotlay.com). SILO gridded daily temperatures, Queensland Government, from Bureau of Meteorology
+  records, CC BY 4.0. Suburbs: ABS ASGS 2021, CC BY 4.0. Base map: (c) OpenStreetMap contributors, ODbL; tiles
+  Protomaps."
+
+UPSTREAM SOURCES AND CHANGES
+  SILO (Scientific Information for Land Owners), Queensland Government: daily maximum and minimum temperature grids
+    (0.05 degrees), 1996 to 2025, from the yearly NetCDF files at
+    https://s3-ap-southeast-2.amazonaws.com/silo-open-data/Official/annual/, fetched on 2026-11-20. Creative Commons
+    Attribution 4.0 International. SILO's grids are interpolated from Bureau of Meteorology station records.
+    Changes: cut to latitude -35.80 to -34.00 and longitude 137.90 to 139.90; each year's hottest day, coldest
+    night, days of 40 C or more and nights of 2 C or less worked out per cell, with their 30-year means; read at a
+    point inside each suburb and at 23 named places by bilinear interpolation.
+
+  Australian Bureau of Statistics, Australian Statistical Geography Standard Edition 3 (2021), Suburbs and
+    Localities, Creative Commons Attribution 4.0 International. Changes: the suburbs and localities in the area
+    kept; outlines simplified by Plotlay; a point inside each worked out.
+
+This is independent work using open data, not endorsed by the Queensland Government, the Bureau of Meteorology or the
+Australian Bureau of Statistics.

@@ -1,0 +1,1050 @@
+{
+ "period": "1996 to 2025",
+ "years": 30,
+ "suburbs": 665,
+ "grid_cells_land": 1194,
+ "grid_cells": 1517,
+ "suburbs_all": {
+  "hottest_day_mean": {
+   "hottest": {
+    "suburb": "Zadows Landing",
+    "value": 44.3,
+    "km_from_cbd": 63.6
+   },
+   "lowest": {
+    "suburb": "Crafers",
+    "value": 39.0,
+    "km_from_cbd": 12.4
+   }
+  },
+  "coldest_night_mean": {
+   "hottest": {
+    "suburb": "Yankalilla",
+    "value": 3.1,
+    "km_from_cbd": 64.0
+   },
+   "lowest": {
+    "suburb": "Pompoota",
+    "value": -1.8,
+    "km_from_cbd": 70.1
+   }
+  },
+  "span_mean": {
+   "hottest": {
+    "suburb": "Woodlane",
+    "value": 46.0,
+    "km_from_cbd": 67.1
+   },
+   "lowest": {
+    "suburb": "Willow Creek",
+    "value": 36.6,
+    "km_from_cbd": 73.0
+   }
+  },
+  "days_40_mean": {
+   "hottest": {
+    "suburb": "Kangaroo Flat (SA)",
+    "value": 8.7,
+    "km_from_cbd": 43.0
+   },
+   "lowest": {
+    "suburb": "Crafers",
+    "value": 0.4,
+    "km_from_cbd": 12.4
+   }
+  },
+  "days_35_mean": {
+   "hottest": {
+    "suburb": "Kangaroo Flat (SA)",
+    "value": 31.6,
+    "km_from_cbd": 43.0
+   },
+   "lowest": {
+    "suburb": "Willow Creek",
+    "value": 5.7,
+    "km_from_cbd": 73.0
+   }
+  },
+  "nights_2_mean": {
+   "hottest": {
+    "suburb": "Nuriootpa",
+    "value": 19.8,
+    "km_from_cbd": 62.2
+   },
+   "lowest": {
+    "suburb": "Willow Creek",
+    "value": 0.1,
+    "km_from_cbd": 73.0
+   }
+  },
+  "nights_0_mean": {
+   "hottest": {
+    "suburb": "Sedan",
+    "value": 5.5,
+    "km_from_cbd": 79.2
+   },
+   "lowest": {
+    "suburb": "Sellicks Beach",
+    "value": 0.0,
+    "km_from_cbd": 46.6
+   }
+  },
+  "hottest_day_record": {
+   "hottest": {
+    "suburb": "Kangaroo Flat (SA)",
+    "value": 47.9,
+    "km_from_cbd": 43.0
+   },
+   "lowest": {
+    "suburb": "Uraidla",
+    "value": 43.3,
+    "km_from_cbd": 13.7
+   }
+  },
+  "coldest_night_record": {
+   "hottest": {
+    "suburb": "Sellicks Beach",
+    "value": 1.6,
+    "km_from_cbd": 46.6
+   },
+   "lowest": {
+    "suburb": "Sedan",
+    "value": -4.5,
+    "km_from_cbd": 79.2
+   }
+  },
+  "summer_max_mean": {
+   "hottest": {
+    "suburb": "Sedan",
+    "value": 30.7,
+    "km_from_cbd": 79.2
+   },
+   "lowest": {
+    "suburb": "Willow Creek",
+    "value": 23.4,
+    "km_from_cbd": 73.0
+   }
+  },
+  "winter_min_mean": {
+   "hottest": {
+    "suburb": "Moana",
+    "value": 8.4,
+    "km_from_cbd": 33.2
+   },
+   "lowest": {
+    "suburb": "Keyneton",
+    "value": 5.0,
+    "km_from_cbd": 65.7
+   }
+  }
+ },
+ "suburbs_within_30km": {
+  "hottest_day_mean": {
+   "hottest": {
+    "suburb": "Penfield Gardens",
+    "value": 43.8,
+    "km_from_cbd": 30.0,
+    "lat": -34.65844,
+    "lng": 138.61322
+   },
+   "lowest": {
+    "suburb": "Crafers",
+    "value": 39.0,
+    "km_from_cbd": 12.4,
+    "lat": -34.98828,
+    "lng": 138.71471
+   }
+  },
+  "coldest_night_mean": {
+   "hottest": {
+    "suburb": "Old Noarlunga",
+    "value": 2.9,
+    "km_from_cbd": 29.6,
+    "lat": -35.18269,
+    "lng": 138.50369
+   },
+   "lowest": {
+    "suburb": "Andrews Farm",
+    "value": 0.0,
+    "km_from_cbd": 28.7,
+    "lat": -34.67494,
+    "lng": 138.65951
+   }
+  },
+  "span_mean": {
+   "hottest": {
+    "suburb": "Macdonald Park",
+    "value": 43.8,
+    "km_from_cbd": 28.9,
+    "lat": -34.67005,
+    "lng": 138.64069
+   },
+   "lowest": {
+    "suburb": "Crafers",
+    "value": 37.8,
+    "km_from_cbd": 12.4,
+    "lat": -34.98828,
+    "lng": 138.71471
+   }
+  },
+  "days_40_mean": {
+   "hottest": {
+    "suburb": "Macdonald Park",
+    "value": 7.4,
+    "km_from_cbd": 28.9,
+    "lat": -34.67005,
+    "lng": 138.64069
+   },
+   "lowest": {
+    "suburb": "Crafers",
+    "value": 0.4,
+    "km_from_cbd": 12.4,
+    "lat": -34.98828,
+    "lng": 138.71471
+   }
+  },
+  "days_35_mean": {
+   "hottest": {
+    "suburb": "Macdonald Park",
+    "value": 28.8,
+    "km_from_cbd": 28.9,
+    "lat": -34.67005,
+    "lng": 138.64069
+   },
+   "lowest": {
+    "suburb": "Crafers",
+    "value": 8.4,
+    "km_from_cbd": 12.4,
+    "lat": -34.98828,
+    "lng": 138.71471
+   }
+  },
+  "nights_2_mean": {
+   "hottest": {
+    "suburb": "Blakeview",
+    "value": 9.9,
+    "km_from_cbd": 29.8,
+    "lat": -34.67564,
+    "lng": 138.7101
+   },
+   "lowest": {
+    "suburb": "Seaford Meadows",
+    "value": 0.2,
+    "km_from_cbd": 29.0,
+    "lat": -35.1713,
+    "lng": 138.48669
+   }
+  },
+  "nights_0_mean": {
+   "hottest": {
+    "suburb": "Macdonald Park",
+    "value": 1.1,
+    "km_from_cbd": 28.9,
+    "lat": -34.67005,
+    "lng": 138.64069
+   },
+   "lowest": {
+    "suburb": "Old Noarlunga",
+    "value": 0.0,
+    "km_from_cbd": 29.6,
+    "lat": -35.18269,
+    "lng": 138.50369
+   }
+  },
+  "hottest_day_record": {
+   "hottest": {
+    "suburb": "Virginia (SA)",
+    "value": 47.7,
+    "km_from_cbd": 29.6,
+    "lat": -34.66261,
+    "lng": 138.57133
+   },
+   "lowest": {
+    "suburb": "Uraidla",
+    "value": 43.3,
+    "km_from_cbd": 13.7,
+    "lat": -34.96063,
+    "lng": 138.74514
+   }
+  },
+  "coldest_night_record": {
+   "hottest": {
+    "suburb": "Old Noarlunga",
+    "value": 1.1,
+    "km_from_cbd": 29.6,
+    "lat": -35.18269,
+    "lng": 138.50369
+   },
+   "lowest": {
+    "suburb": "Macdonald Park",
+    "value": -1.9,
+    "km_from_cbd": 28.9,
+    "lat": -34.67005,
+    "lng": 138.64069
+   }
+  },
+  "summer_max_mean": {
+   "hottest": {
+    "suburb": "Macdonald Park",
+    "value": 30.1,
+    "km_from_cbd": 28.9,
+    "lat": -34.67005,
+    "lng": 138.64069
+   },
+   "lowest": {
+    "suburb": "Crafers",
+    "value": 25.5,
+    "km_from_cbd": 12.4,
+    "lat": -34.98828,
+    "lng": 138.71471
+   }
+  },
+  "winter_min_mean": {
+   "hottest": {
+    "suburb": "Noarlunga Downs",
+    "value": 8.4,
+    "km_from_cbd": 27.1,
+    "lat": -35.15673,
+    "lng": 138.49858
+   },
+   "lowest": {
+    "suburb": "Kenton Valley",
+    "value": 5.7,
+    "km_from_cbd": 29.0,
+    "lat": -34.85205,
+    "lng": 138.90403
+   }
+  }
+ },
+ "places": [
+  {
+   "place": "Gawler",
+   "region": "North",
+   "lat": -34.6,
+   "lng": 138.745,
+   "km_from_cbd": 38.8,
+   "hottest_day_mean": 44.0,
+   "coldest_night_mean": -0.4,
+   "span_mean": 44.4,
+   "days_40_mean": 8.1,
+   "days_35_mean": 30.5,
+   "nights_2_mean": 12.9,
+   "nights_0_mean": 1.8,
+   "hottest_day_record": 47.6,
+   "coldest_night_record": -2.4,
+   "summer_max_mean": 30.4,
+   "winter_min_mean": 6.1
+  },
+  {
+   "place": "Roseworthy",
+   "region": "North",
+   "lat": -34.533,
+   "lng": 138.69,
+   "km_from_cbd": 44.7,
+   "hottest_day_mean": 44.2,
+   "coldest_night_mean": -0.5,
+   "span_mean": 44.7,
+   "days_40_mean": 8.7,
+   "days_35_mean": 31.6,
+   "nights_2_mean": 13.4,
+   "nights_0_mean": 2.2,
+   "hottest_day_record": 47.9,
+   "coldest_night_record": -2.6,
+   "summer_max_mean": 30.5,
+   "winter_min_mean": 6.0
+  },
+  {
+   "place": "Elizabeth",
+   "region": "North",
+   "lat": -34.716,
+   "lng": 138.672,
+   "km_from_cbd": 24.5,
+   "hottest_day_mean": 43.5,
+   "coldest_night_mean": 0.1,
+   "span_mean": 43.3,
+   "days_40_mean": 6.6,
+   "days_35_mean": 27.1,
+   "nights_2_mean": 8.8,
+   "nights_0_mean": 0.9,
+   "hottest_day_record": 47.4,
+   "coldest_night_record": -1.7,
+   "summer_max_mean": 29.8,
+   "winter_min_mean": 6.4
+  },
+  {
+   "place": "Salisbury",
+   "region": "North",
+   "lat": -34.76,
+   "lng": 138.643,
+   "km_from_cbd": 19.1,
+   "hottest_day_mean": 43.5,
+   "coldest_night_mean": 0.2,
+   "span_mean": 43.3,
+   "days_40_mean": 6.6,
+   "days_35_mean": 27.2,
+   "nights_2_mean": 8.1,
+   "nights_0_mean": 0.9,
+   "hottest_day_record": 47.5,
+   "coldest_night_record": -1.5,
+   "summer_max_mean": 29.9,
+   "winter_min_mean": 6.6
+  },
+  {
+   "place": "Two Wells",
+   "region": "North",
+   "lat": -34.593,
+   "lng": 138.513,
+   "km_from_cbd": 38.1,
+   "hottest_day_mean": 43.8,
+   "coldest_night_mean": 0.4,
+   "span_mean": 43.4,
+   "days_40_mean": 7.2,
+   "days_35_mean": 27.8,
+   "nights_2_mean": 7.5,
+   "nights_0_mean": 0.8,
+   "hottest_day_record": 47.7,
+   "coldest_night_record": -1.6,
+   "summer_max_mean": 30.0,
+   "winter_min_mean": 6.6
+  },
+  {
+   "place": "Port Adelaide",
+   "region": "West",
+   "lat": -34.846,
+   "lng": 138.503,
+   "km_from_cbd": 12.7,
+   "hottest_day_mean": 42.6,
+   "coldest_night_mean": 1.2,
+   "span_mean": 41.4,
+   "days_40_mean": 4.1,
+   "days_35_mean": 21.6,
+   "nights_2_mean": 2.9,
+   "nights_0_mean": 0.2,
+   "hottest_day_record": 46.9,
+   "coldest_night_record": -0.6,
+   "summer_max_mean": 28.9,
+   "winter_min_mean": 7.4
+  },
+  {
+   "place": "Semaphore",
+   "region": "West",
+   "lat": -34.839,
+   "lng": 138.482,
+   "km_from_cbd": 14.6,
+   "hottest_day_mean": 42.7,
+   "coldest_night_mean": 1.2,
+   "span_mean": 41.5,
+   "days_40_mean": 4.2,
+   "days_35_mean": 21.8,
+   "nights_2_mean": 2.9,
+   "nights_0_mean": 0.2,
+   "hottest_day_record": 46.9,
+   "coldest_night_record": -0.7,
+   "summer_max_mean": 29.0,
+   "winter_min_mean": 7.4
+  },
+  {
+   "place": "West Lakes",
+   "region": "West",
+   "lat": -34.873,
+   "lng": 138.494,
+   "km_from_cbd": 11.4,
+   "hottest_day_mean": 42.4,
+   "coldest_night_mean": 1.3,
+   "span_mean": 41.1,
+   "days_40_mean": 3.8,
+   "days_35_mean": 20.5,
+   "nights_2_mean": 2.5,
+   "nights_0_mean": 0.1,
+   "hottest_day_record": 46.8,
+   "coldest_night_record": -0.5,
+   "summer_max_mean": 28.7,
+   "winter_min_mean": 7.5
+  },
+  {
+   "place": "Adelaide CBD",
+   "region": "City",
+   "lat": -34.928,
+   "lng": 138.6,
+   "km_from_cbd": 0.0,
+   "hottest_day_mean": 42.5,
+   "coldest_night_mean": 1.7,
+   "span_mean": 40.8,
+   "days_40_mean": 4.1,
+   "days_35_mean": 21.1,
+   "nights_2_mean": 1.5,
+   "nights_0_mean": 0.0,
+   "hottest_day_record": 46.9,
+   "coldest_night_record": -0.0,
+   "summer_max_mean": 28.8,
+   "winter_min_mean": 7.7
+  },
+  {
+   "place": "Glenelg",
+   "region": "West",
+   "lat": -34.98,
+   "lng": 138.515,
+   "km_from_cbd": 9.7,
+   "hottest_day_mean": 42.0,
+   "coldest_night_mean": 1.9,
+   "span_mean": 40.1,
+   "days_40_mean": 2.8,
+   "days_35_mean": 17.2,
+   "nights_2_mean": 1.4,
+   "nights_0_mean": 0.0,
+   "hottest_day_record": 46.3,
+   "coldest_night_record": 0.3,
+   "summer_max_mean": 28.1,
+   "winter_min_mean": 7.9
+  },
+  {
+   "place": "Brighton",
+   "region": "South",
+   "lat": -35.018,
+   "lng": 138.523,
+   "km_from_cbd": 12.2,
+   "hottest_day_mean": 41.7,
+   "coldest_night_mean": 2.2,
+   "span_mean": 39.6,
+   "days_40_mean": 2.5,
+   "days_35_mean": 16.1,
+   "nights_2_mean": 0.9,
+   "nights_0_mean": 0.0,
+   "hottest_day_record": 46.2,
+   "coldest_night_record": 0.6,
+   "summer_max_mean": 27.8,
+   "winter_min_mean": 7.9
+  },
+  {
+   "place": "Modbury",
+   "region": "North east",
+   "lat": -34.833,
+   "lng": 138.684,
+   "km_from_cbd": 13.0,
+   "hottest_day_mean": 42.7,
+   "coldest_night_mean": 0.8,
+   "span_mean": 41.9,
+   "days_40_mean": 4.8,
+   "days_35_mean": 23.2,
+   "nights_2_mean": 4.6,
+   "nights_0_mean": 0.3,
+   "hottest_day_record": 46.8,
+   "coldest_night_record": -0.9,
+   "summer_max_mean": 29.2,
+   "winter_min_mean": 6.8
+  },
+  {
+   "place": "Noarlunga",
+   "region": "South",
+   "lat": -35.14,
+   "lng": 138.497,
+   "km_from_cbd": 25.4,
+   "hottest_day_mean": 41.6,
+   "coldest_night_mean": 2.8,
+   "span_mean": 38.7,
+   "days_40_mean": 2.3,
+   "days_35_mean": 14.6,
+   "nights_2_mean": 0.3,
+   "nights_0_mean": 0.0,
+   "hottest_day_record": 46.2,
+   "coldest_night_record": 1.0,
+   "summer_max_mean": 27.3,
+   "winter_min_mean": 8.3
+  },
+  {
+   "place": "McLaren Vale",
+   "region": "South",
+   "lat": -35.219,
+   "lng": 138.543,
+   "km_from_cbd": 32.8,
+   "hottest_day_mean": 41.4,
+   "coldest_night_mean": 2.7,
+   "span_mean": 38.6,
+   "days_40_mean": 2.0,
+   "days_35_mean": 13.3,
+   "nights_2_mean": 0.3,
+   "nights_0_mean": 0.0,
+   "hottest_day_record": 46.0,
+   "coldest_night_record": 1.1,
+   "summer_max_mean": 26.7,
+   "winter_min_mean": 8.1
+  },
+  {
+   "place": "Aldinga",
+   "region": "South",
+   "lat": -35.278,
+   "lng": 138.458,
+   "km_from_cbd": 41.0,
+   "hottest_day_mean": 41.4,
+   "coldest_night_mean": 2.9,
+   "span_mean": 38.5,
+   "days_40_mean": 1.8,
+   "days_35_mean": 11.7,
+   "nights_2_mean": 0.2,
+   "nights_0_mean": 0.0,
+   "hottest_day_record": 46.1,
+   "coldest_night_record": 1.4,
+   "summer_max_mean": 26.3,
+   "winter_min_mean": 8.3
+  },
+  {
+   "place": "Stirling",
+   "region": "Hills",
+   "lat": -35.004,
+   "lng": 138.719,
+   "km_from_cbd": 13.7,
+   "hottest_day_mean": 39.0,
+   "coldest_night_mean": 1.3,
+   "span_mean": 37.8,
+   "days_40_mean": 0.4,
+   "days_35_mean": 8.4,
+   "nights_2_mean": 2.7,
+   "nights_0_mean": 0.1,
+   "hottest_day_record": 43.4,
+   "coldest_night_record": -0.4,
+   "summer_max_mean": 25.5,
+   "winter_min_mean": 6.1
+  },
+  {
+   "place": "Mount Lofty",
+   "region": "Hills",
+   "lat": -34.977,
+   "lng": 138.709,
+   "km_from_cbd": 11.3,
+   "hottest_day_mean": 39.1,
+   "coldest_night_mean": 1.3,
+   "span_mean": 37.8,
+   "days_40_mean": 0.5,
+   "days_35_mean": 8.7,
+   "nights_2_mean": 2.4,
+   "nights_0_mean": 0.1,
+   "hottest_day_record": 43.4,
+   "coldest_night_record": -0.3,
+   "summer_max_mean": 25.6,
+   "winter_min_mean": 6.1
+  },
+  {
+   "place": "Lobethal",
+   "region": "Hills",
+   "lat": -34.903,
+   "lng": 138.872,
+   "km_from_cbd": 25.0,
+   "hottest_day_mean": 39.9,
+   "coldest_night_mean": 0.7,
+   "span_mean": 39.3,
+   "days_40_mean": 1.0,
+   "days_35_mean": 11.5,
+   "nights_2_mean": 5.3,
+   "nights_0_mean": 0.3,
+   "hottest_day_record": 44.0,
+   "coldest_night_record": -0.8,
+   "summer_max_mean": 26.7,
+   "winter_min_mean": 5.8
+  },
+  {
+   "place": "Mount Barker",
+   "region": "Hills",
+   "lat": -35.067,
+   "lng": 138.859,
+   "km_from_cbd": 28.2,
+   "hottest_day_mean": 40.4,
+   "coldest_night_mean": 0.0,
+   "span_mean": 40.4,
+   "days_40_mean": 1.4,
+   "days_35_mean": 12.9,
+   "nights_2_mean": 8.1,
+   "nights_0_mean": 1.0,
+   "hottest_day_record": 44.3,
+   "coldest_night_record": -1.4,
+   "summer_max_mean": 26.9,
+   "winter_min_mean": 5.9
+  },
+  {
+   "place": "Strathalbyn",
+   "region": "Hills",
+   "lat": -35.26,
+   "lng": 138.893,
+   "km_from_cbd": 45.5,
+   "hottest_day_mean": 42.3,
+   "coldest_night_mean": 0.6,
+   "span_mean": 41.8,
+   "days_40_mean": 3.6,
+   "days_35_mean": 18.0,
+   "nights_2_mean": 5.1,
+   "nights_0_mean": 0.4,
+   "hottest_day_record": 46.4,
+   "coldest_night_record": -1.3,
+   "summer_max_mean": 27.2,
+   "winter_min_mean": 6.9
+  },
+  {
+   "place": "Murray Bridge",
+   "region": "Murraylands",
+   "lat": -35.12,
+   "lng": 139.273,
+   "km_from_cbd": 64.9,
+   "hottest_day_mean": 44.1,
+   "coldest_night_mean": -1.4,
+   "span_mean": 45.5,
+   "days_40_mean": 7.5,
+   "days_35_mean": 27.1,
+   "nights_2_mean": 15.0,
+   "nights_0_mean": 4.0,
+   "hottest_day_record": 47.5,
+   "coldest_night_record": -3.1,
+   "summer_max_mean": 29.4,
+   "winter_min_mean": 5.7
+  },
+  {
+   "place": "Victor Harbor",
+   "region": "Fleurieu",
+   "lat": -35.552,
+   "lng": 138.618,
+   "km_from_cbd": 69.4,
+   "hottest_day_mean": 41.5,
+   "coldest_night_mean": 1.5,
+   "span_mean": 40.1,
+   "days_40_mean": 1.9,
+   "days_35_mean": 10.3,
+   "nights_2_mean": 1.5,
+   "nights_0_mean": 0.1,
+   "hottest_day_record": 45.9,
+   "coldest_night_record": -0.6,
+   "summer_max_mean": 24.5,
+   "winter_min_mean": 7.8
+  },
+  {
+   "place": "Goolwa",
+   "region": "Fleurieu",
+   "lat": -35.502,
+   "lng": 138.782,
+   "km_from_cbd": 65.9,
+   "hottest_day_mean": 42.0,
+   "coldest_night_mean": 1.9,
+   "span_mean": 40.0,
+   "days_40_mean": 2.8,
+   "days_35_mean": 13.5,
+   "nights_2_mean": 1.1,
+   "nights_0_mean": 0.0,
+   "hottest_day_record": 46.6,
+   "coldest_night_record": 0.1,
+   "summer_max_mean": 25.0,
+   "winter_min_mean": 7.9
+  }
+ ],
+ "spread_hottest_days": [
+  {
+   "date": "2013-11-07",
+   "spread": 11.7,
+   "high": {
+    "place": "Gawler",
+    "value": 27.5
+   },
+   "low": {
+    "place": "Mount Barker",
+    "value": 15.8
+   }
+  },
+  {
+   "date": "2024-03-14",
+   "spread": 11.6,
+   "high": {
+    "place": "Two Wells",
+    "value": 27.9
+   },
+   "low": {
+    "place": "Mount Barker",
+    "value": 16.3
+   }
+  },
+  {
+   "date": "1999-01-06",
+   "spread": 11.5,
+   "high": {
+    "place": "Gawler",
+    "value": 43.1
+   },
+   "low": {
+    "place": "McLaren Vale",
+    "value": 31.6
+   }
+  },
+  {
+   "date": "2006-01-29",
+   "spread": 11.5,
+   "high": {
+    "place": "Gawler",
+    "value": 31.6
+   },
+   "low": {
+    "place": "Mount Barker",
+    "value": 20.2
+   }
+  },
+  {
+   "date": "2013-12-20",
+   "spread": 10.8,
+   "high": {
+    "place": "Gawler",
+    "value": 41.7
+   },
+   "low": {
+    "place": "McLaren Vale",
+    "value": 30.9
+   }
+  },
+  {
+   "date": "2006-02-01",
+   "spread": 10.5,
+   "high": {
+    "place": "Gawler",
+    "value": 29.1
+   },
+   "low": {
+    "place": "Stirling",
+    "value": 18.6
+   }
+  },
+  {
+   "date": "1997-12-18",
+   "spread": 10.4,
+   "high": {
+    "place": "Gawler",
+    "value": 25.4
+   },
+   "low": {
+    "place": "Mount Barker",
+    "value": 15.0
+   }
+  },
+  {
+   "date": "1997-12-13",
+   "spread": 10.2,
+   "high": {
+    "place": "Salisbury",
+    "value": 36.7
+   },
+   "low": {
+    "place": "McLaren Vale",
+    "value": 26.4
+   }
+  }
+ ],
+ "spread_coldest_nights": [
+  {
+   "date": "2006-12-08",
+   "spread": 12.5,
+   "high": {
+    "place": "Salisbury",
+    "value": 22.3
+   },
+   "low": {
+    "place": "Mount Barker",
+    "value": 9.8
+   }
+  },
+  {
+   "date": "1996-02-22",
+   "spread": 11.3,
+   "high": {
+    "place": "West Lakes",
+    "value": 25.2
+   },
+   "low": {
+    "place": "Mount Barker",
+    "value": 14.0
+   }
+  },
+  {
+   "date": "2019-01-24",
+   "spread": 11.1,
+   "high": {
+    "place": "Salisbury",
+    "value": 30.7
+   },
+   "low": {
+    "place": "Mount Barker",
+    "value": 19.7
+   }
+  },
+  {
+   "date": "2008-02-17",
+   "spread": 10.9,
+   "high": {
+    "place": "Salisbury",
+    "value": 25.0
+   },
+   "low": {
+    "place": "Mount Barker",
+    "value": 14.0
+   }
+  },
+  {
+   "date": "2008-03-17",
+   "spread": 10.5,
+   "high": {
+    "place": "Noarlunga",
+    "value": 28.7
+   },
+   "low": {
+    "place": "Mount Barker",
+    "value": 18.2
+   }
+  },
+  {
+   "date": "1999-11-20",
+   "spread": 10.4,
+   "high": {
+    "place": "Adelaide CBD",
+    "value": 22.0
+   },
+   "low": {
+    "place": "Mount Barker",
+    "value": 11.7
+   }
+  },
+  {
+   "date": "2006-11-27",
+   "spread": 10.0,
+   "high": {
+    "place": "Salisbury",
+    "value": 19.5
+   },
+   "low": {
+    "place": "Mount Barker",
+    "value": 9.4
+   }
+  },
+  {
+   "date": "1997-02-04",
+   "spread": 10.0,
+   "high": {
+    "place": "Adelaide CBD",
+    "value": 25.9
+   },
+   "low": {
+    "place": "Mount Barker",
+    "value": 15.9
+   }
+  }
+ ],
+ "gawler_vs_glenelg": {
+  "date": "2023-01-11",
+  "gawler": 36.3,
+  "glenelg": 28.6,
+  "diff": 7.7,
+  "days_5_plus_per_year": 4.4,
+  "days_8_plus": 0
+ },
+ "featured_2019_01_24": {
+  "Gawler": 47.6,
+  "Roseworthy": 47.9,
+  "Elizabeth": 47.4,
+  "Salisbury": 47.5,
+  "Two Wells": 47.7,
+  "Port Adelaide": 46.9,
+  "Semaphore": 46.9,
+  "West Lakes": 46.8,
+  "Adelaide CBD": 46.9,
+  "Glenelg": 46.3,
+  "Brighton": 46.2,
+  "Modbury": 46.8,
+  "Noarlunga": 46.2,
+  "McLaren Vale": 46.0,
+  "Aldinga": 46.1,
+  "Stirling": 43.4,
+  "Mount Lofty": 43.4,
+  "Lobethal": 44.0,
+  "Mount Barker": 44.3,
+  "Strathalbyn": 46.4,
+  "Murray Bridge": 47.4,
+  "Victor Harbor": 45.9,
+  "Goolwa": 46.6
+ },
+ "cbd_coldest_night": {
+  "date": "2020-08-05",
+  "values": {
+   "Gawler": -2.4,
+   "Roseworthy": -2.6,
+   "Elizabeth": -1.6,
+   "Salisbury": -1.3,
+   "Two Wells": -1.2,
+   "Port Adelaide": -0.2,
+   "Semaphore": -0.2,
+   "West Lakes": -0.1,
+   "Adelaide CBD": -0.0,
+   "Glenelg": 0.5,
+   "Brighton": 0.7,
+   "Modbury": -0.9,
+   "Noarlunga": 1.5,
+   "McLaren Vale": 1.5,
+   "Aldinga": 1.8,
+   "Stirling": 0.2,
+   "Mount Lofty": 0.2,
+   "Lobethal": -0.4,
+   "Mount Barker": -0.6,
+   "Strathalbyn": -0.1,
+   "Murray Bridge": -2.7,
+   "Victor Harbor": 1.4,
+   "Goolwa": 2.1
+  }
+ },
+ "within_30km": {
+  "hottest_day_mean": {
+   "low": {
+    "suburb": "Crafers",
+    "value": 39.0,
+    "km": 12.4
+   },
+   "high": {
+    "suburb": "Eyre",
+    "value": 43.8,
+    "km": 26.4
+   }
+  },
+  "coldest_night_mean": {
+   "low": {
+    "suburb": "Andrews Farm",
+    "value": 0.0,
+    "km": 28.7
+   },
+   "high": {
+    "suburb": "Port Noarlunga South",
+    "value": 2.9,
+    "km": 28.3
+   }
+  },
+  "days_40_mean": {
+   "low": {
+    "suburb": "Crafers",
+    "value": 0.4,
+    "km": 12.4
+   },
+   "high": {
+    "suburb": "Andrews Farm",
+    "value": 7.4,
+    "km": 28.7
+   }
+  },
+  "nights_2_mean": {
+   "low": {
+    "suburb": "Seaford Meadows",
+    "value": 0.2,
+    "km": 29.0
+   },
+   "high": {
+    "suburb": "Blakeview",
+    "value": 9.9,
+    "km": 29.8
+   }
+  },
+  "count": 423
+ },
+ "six_plus_days_40": 125,
+ "board": [
+  "11.5 °C\napart on 6 Jan 1999: Gawler 43.1, McLaren Vale 31.6",
+  "7.4 against 0.4\ndays of 40 °C or more a year: Andrews Farm and Crafers, 35 km apart",
+  "9.9 against 0.2\nnights of 2 °C or less a year: Blakeview and Seaford Meadows"
+ ],
+ "story": "The northern plains and the Murraylands get both ends: the hottest days and the coldest nights, far from the sea. The Hills stay cooler by day, about 3 °C under the city on the average hottest day. The coast is milder at both ends. SILO’s grid is about 5 km across, so frost hollows and sea breezes are smoothed out."
+}
